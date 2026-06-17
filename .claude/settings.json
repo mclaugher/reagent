@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR/.venv/bin/reagent\" deadlines --upcoming --plain 2>/dev/null || true"
+          }
+        ]
+      }
+    ]
+  }
+}

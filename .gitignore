@@ -1,0 +1,9 @@
+.env
+*.db
+offers/
+reports/
+__pycache__/
+*.pyc
+.venv/
+dist/
+*.egg-info/
